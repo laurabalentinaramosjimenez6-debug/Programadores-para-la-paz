@@ -1,0 +1,11 @@
+El login es el proceso que permite identificar a un usuario antes de darle acceso a una plataforma o a ciertas funciones.
+
+Es importante porque no todos los usuarios deben tener acceso a la misma información o acciones dentro del sistema.
+
+Algunas rutas deben estar protegidas para evitar que personas no autorizadas modifiquen o vean datos sensibles.
+
+No se deben exponer contraseñas, tokens, claves de API, documentos de identidad ni información personal de los usuarios.
+
+La autenticación ayuda a mantener la seguridad y el control dentro de la aplicación.
+
+También permite llevar un registro de quién realiza cada acción dentro del sistema.

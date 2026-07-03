@@ -1,0 +1,24 @@
+Entidad: Causa  
+
+Es básicamente una publicación que hace una persona cuando quiere contar algo o dejar un registro en la plataforma  
+
+Campos principales:  
+- id  
+- titulo  
+- descripcion  
+- fecha  
+
+Sirve para organizar la información de lo que la comunidad va registrando y poderle hacer seguimiento  
+
+
+Entidad: Usuario  
+
+Es la persona que entra y usa la plataforma  
+
+Campos principales:  
+- id  
+- nombre  
+- correo  
+- rol  
+
+Sirve para saber quién está usando el sistema y controlar lo que puede hacer cada uno según su rol  

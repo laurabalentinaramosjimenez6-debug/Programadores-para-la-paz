@@ -1,0 +1,8 @@
+Una plataforma de participación ciudadana necesita base de datos porque permite organizar la información de manera estructurada y fácil de consultar.
+La autenticación es importante para controlar quién puede acceder al sistema y proteger la información de los usuarios.
+También es necesario proteger los datos sensibles para evitar problemas de privacidad o mal uso de la información.
+Sin una base de datos no sería posible hacer seguimiento a las causas o aportes de la comunidad.
+El login ayuda a mantener la seguridad y el orden dentro de la plataforma.
+La interfaz permite que los usuarios interactúen de forma sencilla con el sistema.
+Todo esto en conjunto hace que la plataforma sea más confiable y funcional.
+Además fortalece la transparencia en los procesos comunitarios.
