@@ -1,0 +1,9 @@
+Sistema operativo: Es el entorno donde se ejecutan los programas y recursos del servidor como Linux o Windows.
+
+Node.js: Es el entorno que permite ejecutar JavaScript en el servidor.
+
+Aplicación server.js: Es el archivo principal donde se define el comportamiento del servidor y sus rutas.
+
+Puerto: Es el punto de entrada por donde el servidor recibe solicitudes, en este caso el 3000.
+
+Logs: Son registros que guardan información de lo que ocurre en el servidor como errores o ejecuciones.

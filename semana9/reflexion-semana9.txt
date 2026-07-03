@@ -1,0 +1,8 @@
+Es importante que las plataformas comunitarias funcionen en un servidor estable porque de esto depende que las personas puedan acceder a la información en cualquier momento.
+Si el servidor falla la comunicación entre la comunidad se ve afectada.
+La seguridad también es fundamental porque protege los datos y evita accesos no autorizados.
+Un servidor bien configurado permite que las aplicaciones respondan rápido y sin errores.
+Además los logs ayudan a identificar problemas y corregirlos a tiempo.
+El uso de Node.js facilita la creación de servicios eficientes y organizados.
+El puerto permite que los usuarios se conecten al sistema de forma ordenada.
+En general la estabilidad del servidor genera confianza en la comunidad.
