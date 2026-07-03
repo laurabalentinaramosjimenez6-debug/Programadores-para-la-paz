@@ -1,0 +1,2 @@
+Al consultar la ruta GET /reportes, el sistema muestra todos los reportes que se han registrado previamente mediante la ruta POST. Cada reporte aparece dentro de una lista con su id, tipo y descripción. Esta información se almacena temporalmente en un array llamado reportes. Si el servidor se reinicia, los datos se eliminan porque se encuentran únicamente en memoria y no en una base de datos.
+.
