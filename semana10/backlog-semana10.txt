@@ -1,0 +1,9 @@
+Como ciudadano quiero registrar una incidencia para dejar evidencia de una situación en mi comunidad.
+
+Como coordinador quiero priorizar los reportes para darles seguimiento según su importancia.
+
+Como miembro del equipo quiero consultar el estado de los casos para hacer seguimiento al avance.
+
+Como usuario quiero recibir notificaciones sobre actualizaciones de mis reportes para estar informado.
+
+Como administrador quiero organizar las tareas del equipo para mejorar la eficiencia del proyecto.

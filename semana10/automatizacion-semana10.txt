@@ -1,0 +1,5 @@
+El flujo podría iniciarse cuando se registra un nuevo reporte dentro del sistema.
+
+El mensaje que se enviaría a Telegram sería algo como Nuevo reporte recibido revisar el sistema de seguimiento.
+
+La información que no debe enviarse incluye nombres completos documentos de identidad direcciones teléfonos o cualquier dato personal sensible.

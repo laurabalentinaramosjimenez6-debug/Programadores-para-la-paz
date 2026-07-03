@@ -1,0 +1,5 @@
+Las dos tareas que haría primero serían registrar incidencias y consultar el estado de los reportes.
+
+Estas son las más importantes porque permiten iniciar el flujo de información y dar seguimiento a los casos desde el principio.
+
+Para mí una tarea está terminada cuando funciona correctamente, fue revisada por el equipo y queda registrada con evidencia en el repositorio o sistema.
