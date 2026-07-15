@@ -1,0 +1,10 @@
+Evento que activa la automatización:
+Nueva causa registrada en la plataforma.
+
+Mensaje que se envía:
+"Nueva causa creada en la plataforma. Revise los detalles en el sistema."
+
+Información que no debe enviarse:
+Cédulas, números de teléfono, direcciones, correos electrónicos, comentarios sensibles o cualquier dato personal de los usuarios.
+
+La automatización puede realizarse mediante n8n o Telegram para informar a los administradores cuando se registre una nueva causa.
